@@ -10,4 +10,8 @@ later edited by me. so feel free to apply any changes.
 <img width="1100" height="958" alt="image" src="https://github.com/user-attachments/assets/1d91cb3a-7299-433e-8032-57570968a181" />
 this rank is connected to a pythonic server and you can see the project from: https://github.com/UndrDsk0M/DataBase-Server ( however it is in Persian )
 
-you can send your suggestions to my email or fork the whole project  
+you can send your suggestions to my email or fork the whole project
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
